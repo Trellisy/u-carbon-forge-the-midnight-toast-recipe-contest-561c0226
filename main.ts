@@ -11,3 +11,5 @@ const RECIPE =
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/entry.txt`, RECIPE, "utf8");
+
+// u-carbon-forge-the-midnight-toast-recipe-contest-561c0226: second in-session edit; entry unchanged, output identical.
